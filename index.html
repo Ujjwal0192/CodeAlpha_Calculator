@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Model C-01 — Desk Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="chassis-wrap">
+    <section class="chassis" aria-label="Industrial Desk Calculator">
+      <div class="top-bezel">
+        <span class="model-id">MODEL C-01</span>
+        <span class="status-dot">KBD READY</span>
+      </div>
+
+      <div class="readout" role="status" aria-live="polite">
+        <div class="expr-line" id="previousOperand"></div>
+        <div class="val-line" id="currentOperand">0</div>
+      </div>
+
+      <div class="keypad">
+        <button class="key key-muted span-2" data-action="clear">AC</button>
+        <button class="key key-muted" data-action="delete">DEL</button>
+        <button class="key key-op" data-operator="÷">&divide;</button>
+
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+        <button class="key key-op" data-operator="×">&times;</button>
+
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="6">6</button>
+        <button class="key key-op" data-operator="−">&minus;</button>
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="2">2</button>
+        <button class="key" data-number="3">3</button>
+        <button class="key key-op" data-operator="+">+</button>
+
+        <button class="key span-2" data-number="0">0</button>
+        <button class="key" data-number=".">.</button>
+        <button class="key key-eq" data-action="equals">=</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
